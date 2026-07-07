@@ -49,6 +49,14 @@ docs/
   design-system.md       paleta, escala tipográfica e convenções de componente
 ```
 
+## Testes
+
+```bash
+npm test
+```
+
+Cobre a lógica pura em `src/lib/` (cálculo do calendário litúrgico via computus e distância haversine). A UI ainda não tem testes.
+
 ## Status
 
-Em desenvolvimento pessoal. `src/screens.tsx` ainda concentra as cinco telas num arquivo só e deveria ser dividido; não há testes automatizados ainda.
+Em desenvolvimento pessoal.
