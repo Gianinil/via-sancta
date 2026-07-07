@@ -1,13 +1,13 @@
 import type { ImageSourcePropType } from 'react-native';
 
 export const saintImages = {
-  francis: require('../assets/saints/saint-francis.png') as ImageSourcePropType,
-  teresa: require('../assets/saints/saint-teresa.png') as ImageSourcePropType,
-  joseph: require('../assets/saints/saint-joseph.png') as ImageSourcePropType,
-  rosario: require('../assets/saints/nossa-senhora-rosario.png') as ImageSourcePropType,
-  antonio: require('../assets/saints/santo-antonio.png') as ImageSourcePropType,
-  coracao: require('../assets/saints/sagrado-coracao.png') as ImageSourcePropType,
-  misericordia: require('../assets/saints/divina-misericordia.png') as ImageSourcePropType,
+  francis: require('../../assets/saints/saint-francis.png') as ImageSourcePropType,
+  teresa: require('../../assets/saints/saint-teresa.png') as ImageSourcePropType,
+  joseph: require('../../assets/saints/saint-joseph.png') as ImageSourcePropType,
+  rosario: require('../../assets/saints/nossa-senhora-rosario.png') as ImageSourcePropType,
+  antonio: require('../../assets/saints/santo-antonio.png') as ImageSourcePropType,
+  coracao: require('../../assets/saints/sagrado-coracao.png') as ImageSourcePropType,
+  misericordia: require('../../assets/saints/divina-misericordia.png') as ImageSourcePropType,
 };
 
 export type EssentialPrayer = {
