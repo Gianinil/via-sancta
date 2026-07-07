@@ -3,6 +3,7 @@
     "name": "Via Sancta",
     "slug": "via-sancta",
     "version": "1.0.0",
+    "scheme": "viasancta",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -28,7 +29,8 @@
         {
           "locationWhenInUsePermission": "Usamos sua localização apenas para encontrar igrejas católicas próximas."
         }
-      ]
+      ],
+      "expo-router"
     ],
     "splash": {
       "image": "./assets/splash-icon.png",
