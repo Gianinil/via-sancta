@@ -15,6 +15,7 @@ Tudo funciona offline: preferências, diário, intenções e lembretes ficam sal
 ## Stack
 
 - [Expo](https://expo.dev) SDK 54 · React Native 0.81 · React 19 · TypeScript
+- [Expo Router](https://docs.expo.dev/router/introduction/) para navegação por arquivos
 - `@react-native-async-storage/async-storage` para persistência local
 - `expo-location` para a busca de igreja mais próxima
 - `expo-haptics`, `expo-linear-gradient`, `react-native-svg`, `lucide-react-native`
@@ -35,14 +36,24 @@ Requer o app **Expo Go** no celular (ou um emulador Android/simulador iOS config
 ## Estrutura
 
 ```
-App.tsx              ponto de entrada: fontes, tema, onboarding, navegação entre abas
+app/
+  _layout.tsx           fontes, tema e o redirecionamento para o onboarding
+  onboarding.tsx         rota do onboarding
+  (tabs)/
+    _layout.tsx           renderiza a tela ativa + BottomNav
+    index.tsx             Hoje
+    pray.tsx               Rezar
+    path.tsx               Caminho
+    learn.tsx               Aprender
+    community.tsx           Comunidade
 src/
-  screens.tsx         as cinco telas principais + onboarding
-  components.tsx       componentes de UI compartilhados (ScreenShell, BottomNav, cards, botões...)
-  theme.ts             paleta clara/escura e preferência de tema
-  storage.ts           persistência local (AsyncStorage)
-  haptics.ts           feedback tátil
-  data.ts              definição das abas e do plano do dia
+  screens/               as cinco telas + onboarding (uma por arquivo)
+  components.tsx         componentes de UI compartilhados (ScreenShell, BottomNav, cards, botões...)
+  lib/                   lógica pura sem dependência de React Native (calendário litúrgico, geo, texto) — o que tem testes
+  theme.ts               paleta clara/escura e preferência de tema
+  storage.ts              persistência local (AsyncStorage)
+  haptics.ts               feedback tátil
+  data.ts                  definição das abas e do plano do dia
 assets/saints/          arte das telas do Caminho
 docs/
   ux-strategy.md        pensamento de produto por trás de cada aba
