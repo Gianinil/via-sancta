@@ -10,10 +10,6 @@ export const saintImages = {
   misericordia: require('../assets/saints/divina-misericordia.png') as ImageSourcePropType,
 };
 
-export function capitalizeFirst(text: string): string {
-  return text.charAt(0).toUpperCase() + text.slice(1);
-}
-
 export type EssentialPrayer = {
   key: string;
   title: string;

@@ -17,6 +17,7 @@ import {
   type Notice,
 } from './shared-components';
 import { styles } from './styles';
+import { distanceInMeters, formatDistance } from '../lib/geo';
 
 type NearestChurch = {
   name: string;
@@ -25,27 +26,6 @@ type NearestChurch = {
   distanceLabel: string;
   address?: string;
 };
-
-function toRadians(degrees: number): number {
-  return (degrees * Math.PI) / 180;
-}
-
-function distanceInMeters(lat1: number, lon1: number, lat2: number, lon2: number): number {
-  const earthRadius = 6371000;
-  const dLat = toRadians(lat2 - lat1);
-  const dLon = toRadians(lon2 - lon1);
-  const a =
-    Math.sin(dLat / 2) ** 2 +
-    Math.cos(toRadians(lat1)) * Math.cos(toRadians(lat2)) * Math.sin(dLon / 2) ** 2;
-  return earthRadius * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
-}
-
-function formatDistance(meters: number): string {
-  if (meters < 1000) {
-    return `${Math.max(10, Math.round(meters / 10) * 10)} m`;
-  }
-  return `${(meters / 1000).toFixed(1).replace('.', ',')} km`;
-}
 
 // Free, keyless lookup against OpenStreetMap's public Overpass API — no
 // billing, no API key to protect, no server needed. Coverage depends on how

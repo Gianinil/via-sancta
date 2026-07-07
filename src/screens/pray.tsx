@@ -21,7 +21,8 @@ import {
 } from '../components';
 import { hapticSuccess, hapticTap } from '../haptics';
 import { colors, fonts, radius, spacing } from '../theme';
-import { capitalizeFirst, essentialPrayers, saintImages } from './shared-data';
+import { essentialPrayers, saintImages } from './shared-data';
+import { capitalizeFirst } from '../lib/text';
 import {
   Content,
   ModalSheet,
